@@ -96,7 +96,7 @@ Part 2 — Safe reports with Dampener: 456
 
 ```JavaScript
 const isReportSafe = require('./isReportSafe.js');
-import getFormattedData = require('./getData.js');
+const getFormattedData = require('./getData.js');
 
 const reports = await getFormattedData();
 const safeReports = reports.filter(report => isReportSafe(report.split(' ').map(Number)));
